@@ -6,8 +6,8 @@ permalink: /publications/
 The full list of publications can be found on [Google Scholar](https://scholar.google.co.uk/citations?user=rg5x6CAAAAAJ) (1796 citations, h-index 20).
 
 ## 2026
-* Netting Phish in the IPFS Ocean: Real-Time Monitoring and Characterization of Decentralized Phishing Campaigns - **ACM WWW'26**
-* Open or Blocked Skies? Community Moderation Practices in Bluesky - **ACM WWW'26**
+* [Netting Phish in the IPFS Ocean: Real-Time Monitoring and Characterization of Decentralized Phishing Campaigns](publications/netting_phish.pdf) - **ACM WWW'26**
+* [Open or Blocked Skies? Community Moderation Practices in Bluesky](publications/blocking_bluesky.pdf) - **ACM WWW'26**
 
 ## 2025
 * [Bootstrapping Social Networks: Lessons from Bluesky Starter Packs](publications/bluesky2.pdf) - **AAAI ICWSM'25**
@@ -26,7 +26,7 @@ The full list of publications can be found on [Google Scholar](https://scholar.g
 
 ## 2023
 * [The cloud strikes back: Investigating the decentralization of IPFS](publications/ipfs_decentralization.pdf) - **ACM IMC'23**
-* Next-generation distributed hash tables - **CoNEXT Student Workshop'23**
+* [Next-generation distributed hash tables](publications/next_gen_dht.pdf) - **CoNEXT Student Workshop'23**
 * [Don’t get hijacked: Prevalence, mitigation, and impact of non-secure DNS dynamic updates](publications/dont_get_hijacked.pdf) - **IEEE TrustCom’23**
 * [Exploring locality in Ethereum transactions](publications/locality_ethereum.pdf) - **BRAINS'23**
 * Ditto: Towards decentralised similarity search for web3 services - **IEEE DAPPS'23**
@@ -42,32 +42,33 @@ The full list of publications can be found on [Google Scholar](https://scholar.g
 ## 2019
 * [Proof-of-Prestige: A Useful Work Reward System for Unverifiable Tasks](publications/pop.pdf) - **IEEE ICBC’19**
 * [Compute First Networking: Distributed Computing meets ICN](publications/cfn.pdf) - **ACM ICN’19**
-* Towards Peer-to-Peer Content Retrieval Markets: Enhancing IPFS with ICN - **ACM ICN’19**
+* [Towards Peer-to-Peer Content Retrieval Markets: Enhancing IPFS with ICN](publications/ipfs_icn.pdf) - **ACM ICN’19**
 
 
 ## 2018
-* **RICE: Remote Method Invocation in ICN** - ACM Information-Centric Networks ICN’18
+* [**RICE: Remote Method Invocation in ICN**](publications/rice.pdf) - ACM Information-Centric Networks ICN’18
     * Best Paper Award
-* **Open Security Issues for Edge Named Function Environments** - IEEE Communications Magazine 19/11/2018
+* [**Open Security Issues for Edge Named Function Environments**](publications/edge_security.pdf) - IEEE Communications Magazine 19/11/2018
 
 ## 2017
-* **NFaaS: Named Function as a Service** - ACM Information-Centric Networks ICN’17
-* **Trickle-D: Near-optimal Fairness and Low Transmission Load with Dynamic Redundancy** - IEEE Internet of Things Journal 01/09/2017
-* **Wireless Sensor Networks and Multi-UAV Systems for Natural Disaster Management** - Elsevier Computer Networks 09/04/2017
+* [**NFaaS: Named Function as a Service**](publications/nfaas.pdf) - ACM Information-Centric Networks ICN’17
+* [**Trickle-D: Near-optimal Fairness and Low Transmission Load with Dynamic Redundancy**](publications/trickle_d.pdf) - IEEE Internet of Things Journal 01/09/2017
+* [**Wireless Sensor Networks and Multi-UAV Systems for Natural Disaster Management**](publications/uav.pdf) - Elsevier Computer Networks 09/04/2017
 
 ## 2016
-* **Zone Poisoning: The How and Where of Non-Secure DNS Dynamic Updates** - ACM IMC 2016
-* **WEAVE: Efficient Geographical Routing in Large-Scale Networks** - European Conference on Wireless Sensor Networks EWSN’16
+* [**Zone Poisoning: The How and Where of Non-Secure DNS Dynamic Updates**](publications/zone_poisoning.pdf) - ACM IMC 2016
+* [**WEAVE: Efficient Geographical Routing in Large-Scale Networks**](publications/weave.pdf) - European Conference on Wireless Sensor Networks EWSN’16
 * **Extending Network Coverage During Natural Disasters** - IEEE AINA’2016
 
 ## 2015
 * **Featurecast: Lightweight Data-Centric Communications for Wireless Sensor Networks** - European Conference on Wireless Sensor Networks EWSN’15
-* **Low Overhead Loop-Free Routing in Wireless Sensor Networks** - WiMob’15
+* [**Low Overhead Loop-Free Routing in Wireless Sensor Networks**](publications/loop_free.pdf) - WiMob’15
 
 ## Workshops/Demos/Tech Reports
 
 * [Data availability sampling in ethereum: Analysis of P2P networking requirements](publications/data_availability_p2p.pdf) - Tech Report
 * [Low-latency, Scalable, DeFi with Zef](publications/zef.pdf) - Tech Report
+* [Airtnt: Fair Exchange Payment for Outsourced Secure Enclave Computations](publications/airtnt.pdf) - Tech Report
 * **Rewarding device-to-device content dissemination using Proof-of-Prestige** - IEEE International Conference on Blockchain and Cryptocurrency ICBC’19
 * **AStERISK: Auction-based Shared Economy ResolutIon System for blocKchain** - Usenix Network and Distributed System Security Symposium NDSS’19, DISS workshop
 * [SPOC: Secure Payments for Outsourced Computations](publications/spoc.pdf) - Usenix Network and Distributed System Security Symposium NDSS’18, DISS workshop
